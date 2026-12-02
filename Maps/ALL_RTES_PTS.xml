@@ -7,7 +7,6 @@
     <Line Name="A339_0">OSUVI.A339.IKUMA</Line>
     <Line Name="A346_0">OVRON.A346.SALAG</Line>
     <Line Name="A464_0">UPLAR.A464.KIKEM</Line>
-    <Line Name="A577_0">MI NDB.A577.AGTOS</Line>
     <Line Name="A578_0">KALAG.A578.PNI NDB</Line>
     <Line Name="A579_0">CUFFY.A579.NOBAR</Line>
     <Line Name="A580_0">AGREX.A580.BUVAR</Line>
@@ -156,13 +155,12 @@
     <Line Name="Q187_0">NA VOR.Q187.NAMLA</Line>
     <Line Name="Q192_0">NA VOR.Q192.LAVAV</Line>
     <Line Name="Q271_0">MELEB.Q271.NA VOR</Line>
-    <Line Name="Q281_0">MI NDB.Q281.NAVUA</Line>
     <Line Name="Q289_0">MELEB.Q289.NAVUA</Line>
     <Line Name="Q296_0">NN VOR.Q296.NAVUA</Line>
     <Line Name="Q302_0">NA VOR.Q302.ONOLU</Line>
     <Line Name="Q31_0">NA VOR.Q31.GUSMA</Line>
     <Line Name="Q310_0">NA VOR.Q310.TOMIK</Line>
-    <Line Name="Q311_0">MI NDB.Q311.NAMLA</Line>
+    <Line Name="Q311_0">NN VOR.Q311.NAMLA</Line>
     <Line Name="Q343_0">NN VOR.Q343.RUMOT</Line>
     <Line Name="Q35_0">NA VOR.Q35.AGSEK</Line>
     <Line Name="Q355_0">NN VOR.Q355.NFSW</Line>
@@ -179,7 +177,6 @@
     <Line Name="Q77_0">NIMIL.Q77.NFNH</Line>
     <Line Name="Q810_0">NA VOR.Q810.NFNK</Line>
     <Line Name="Q820_0">NA VOR.Q820.NFNG</Line>
-    <Line Name="Q920_0">MI NDB.Q920.DAMOK</Line>
     <Line Name="Q95_0">LAVAV.Q95.MAMDU</Line>
     <Line Name="Q980_0">NA VOR.Q980.MOALA</Line>
     <Line Name="R204_0">KEONE.R204.CS VOR</Line>
@@ -194,7 +191,6 @@
     <Line Name="R587_0">BN VOR.R587.VLI VOR</Line>
     <Line Name="R599_0">ENDAL.R599.DUGAN</Line>
     <Line Name="T17_0">TISTO.T17.JPA VOR</Line>
-    <Line Name="T272_0">MI NDB.T272.NAVUA</Line>
     <Line Name="T273_0">MELEB.T273.NAVUA</Line>
     <Line Name="T275_0">MELEB.T275.NAMLA</Line>
     <Line Name="T276_0">NA NDB.T276.NFNS</Line>
@@ -202,7 +198,6 @@
     <Line Name="T279_0">MELEB.T279.NFNS</Line>
     <Line Name="T282_0">MELEB.T282.MAMDU</Line>
     <Line Name="T286_0">NA NDB.T286.NFNK</Line>
-    <Line Name="T287_0">MI NDB.T287.NA NDB</Line>
     <Line Name="T288_0">MELEB.T288.NA NDB</Line>
     <Line Name="T360_0">MAMDU.T360.NA NDB</Line>
     <Line Name="T490_0">NAVUA.T490.NA NDB</Line>
@@ -291,12 +286,12 @@
       <Point>OPEKO</Point>
       <Point>AGUST</Point>
       <Point>LARAB</Point>
-      <Point>AGTOS</Point>
       <Point>KALAG</Point>
       <Point>NISET</Point>
       <Point>SAKLO</Point>
       <Point>POREN</Point>
       <Point>AGTEM</Point>
+      <Point>AGTOS</Point>
       <Point>AGTAG</Point>
       <Point>TARON</Point>
       <Point>TUTRI</Point>
@@ -713,7 +708,6 @@
       <Point>NFNH</Point>
       <Point>NFNK</Point>
       <Point>NFNG</Point>
-      <Point>DAMOK</Point>
       <Point>MAMDU</Point>
       <Point>MOALA</Point>
       <Point>KEONE</Point>
@@ -750,7 +744,6 @@
       <Point>SADIM</Point>
       <Point>RUMUS</Point>
       <Point>TISTO</Point>
-      <Point>NUNSI</Point>
       <Point>MUBRA</Point>
       <Point>DOVIK</Point>
       <Point>ELKEK</Point>
@@ -777,7 +770,6 @@
       <Point>UKS NDB</Point>
       <Point>OVRON</Point>
       <Point>UNVAT</Point>
-      <Point>MI NDB</Point>
       <Point>NN VOR</Point>
       <Point>FU NDB</Point>
       <Point>BO NDB</Point>
@@ -908,7 +900,6 @@
     <Line Name="A339_0">OSUVI.A339.ELBIS</Line>
     <Line Name="A346_0">TEKEP.A346.SALAG</Line>
     <Line Name="A464_0">UPLAR.A464.UPLAR</Line>
-    <Line Name="A577_0">MI NDB.A577.AGTOS</Line>
     <Line Name="A578_0">KALAG.A578.PNI NDB</Line>
     <Line Name="A579_0">CUFFY.A579.VIRAR</Line>
     <Line Name="A580_0">AGREX.A580.BUVAR</Line>
@@ -1045,13 +1036,12 @@
     <Line Name="Q187_0">NA VOR.Q187.NAMLA</Line>
     <Line Name="Q192_0">NA VOR.Q192.LAVAV</Line>
     <Line Name="Q271_0">MELEB.Q271.NA VOR</Line>
-    <Line Name="Q281_0">MI NDB.Q281.NAVUA</Line>
     <Line Name="Q289_0">MELEB.Q289.NAVUA</Line>
     <Line Name="Q296_0">NN VOR.Q296.NAVUA</Line>
     <Line Name="Q302_0">NA VOR.Q302.ONOLU</Line>
     <Line Name="Q31_0">NA VOR.Q31.GUSMA</Line>
     <Line Name="Q310_0">NA VOR.Q310.TOMIK</Line>
-    <Line Name="Q311_0">MI NDB.Q311.NAMLA</Line>
+    <Line Name="Q311_0">NN VOR.Q311.NAMLA</Line>
     <Line Name="Q343_0">NN VOR.Q343.RUMOT</Line>
     <Line Name="Q35_0">NA VOR.Q35.AGSEK</Line>
     <Line Name="Q355_0">NN VOR.Q355.NFSW</Line>
@@ -1068,7 +1058,6 @@
     <Line Name="Q77_0">NIMIL.Q77.NFNH</Line>
     <Line Name="Q810_0">NA VOR.Q810.NFNK</Line>
     <Line Name="Q820_0">NA VOR.Q820.NFNG</Line>
-    <Line Name="Q920_0">MI NDB.Q920.DAMOK</Line>
     <Line Name="Q95_0">LAVAV.Q95.MAMDU</Line>
     <Line Name="Q980_0">NA VOR.Q980.MOALA</Line>
     <Line Name="R204_0">KEONE.R204.CS VOR</Line>
@@ -1082,7 +1071,6 @@
     <Line Name="R584_0">GUNSS.R584.MAJ NDB</Line>
     <Line Name="R587_0">MEPAB.R587.VLI VOR</Line>
     <Line Name="R599_0">ENDAL.R599.DUGAN</Line>
-    <Line Name="T272_0">MI NDB.T272.NAVUA</Line>
     <Line Name="T273_0">MELEB.T273.NAVUA</Line>
     <Line Name="T275_0">MELEB.T275.NAMLA</Line>
     <Line Name="T276_0">NA NDB.T276.NFNS</Line>
@@ -1090,7 +1078,6 @@
     <Line Name="T279_0">MELEB.T279.NFNS</Line>
     <Line Name="T282_0">MELEB.T282.MAMDU</Line>
     <Line Name="T286_0">NA NDB.T286.NFNK</Line>
-    <Line Name="T287_0">MI NDB.T287.NA NDB</Line>
     <Line Name="T288_0">MELEB.T288.NA NDB</Line>
     <Line Name="T360_0">MAMDU.T360.NA NDB</Line>
     <Line Name="T490_0">NAVUA.T490.NA NDB</Line>
@@ -1134,12 +1121,12 @@
       <Point>IGLET</Point>
       <Point>SALAG</Point>
       <Point>UPLAR</Point>
-      <Point>AGTOS</Point>
       <Point>KALAG</Point>
       <Point>NISET</Point>
       <Point>SAKLO</Point>
       <Point>POREN</Point>
       <Point>AGTEM</Point>
+      <Point>AGTOS</Point>
       <Point>AGTAG</Point>
       <Point>TARON</Point>
       <Point>TUTRI</Point>
@@ -1502,7 +1489,6 @@
       <Point>NFNH</Point>
       <Point>NFNK</Point>
       <Point>NFNG</Point>
-      <Point>DAMOK</Point>
       <Point>MAMDU</Point>
       <Point>MOALA</Point>
       <Point>KEONE</Point>
@@ -1532,7 +1518,6 @@
       <Point>NONON</Point>
       <Point>SADIM</Point>
       <Point>RUMUS</Point>
-      <Point>NUNSI</Point>
       <Point>MUBRA</Point>
       <Point>DOVIK</Point>
       <Point>ELKEK</Point>
@@ -1566,7 +1551,6 @@
     </Symbol>
     <Symbol Type="HollowTriangle">
       <Point>MKE VOR</Point>
-      <Point>MI NDB</Point>
       <Point>NN VOR</Point>
       <Point>FU NDB</Point>
       <Point>BO NDB</Point>
@@ -1651,12 +1635,12 @@
       <Point>IGLET</Point>
       <Point>SALAG</Point>
       <Point>UPLAR</Point>
-      <Point>AGTOS</Point>
       <Point>KALAG</Point>
       <Point>NISET</Point>
       <Point>SAKLO</Point>
       <Point>POREN</Point>
       <Point>AGTEM</Point>
+      <Point>AGTOS</Point>
       <Point>AGTAG</Point>
       <Point>TARON</Point>
       <Point>TUTRI</Point>
@@ -2019,7 +2003,6 @@
       <Point>NFNH</Point>
       <Point>NFNK</Point>
       <Point>NFNG</Point>
-      <Point>DAMOK</Point>
       <Point>MAMDU</Point>
       <Point>MOALA</Point>
       <Point>KEONE</Point>
@@ -2049,7 +2032,6 @@
       <Point>NONON</Point>
       <Point>SADIM</Point>
       <Point>RUMUS</Point>
-      <Point>NUNSI</Point>
       <Point>MUBRA</Point>
       <Point>DOVIK</Point>
       <Point>ELKEK</Point>
@@ -2081,7 +2063,6 @@
       <Point>METAN</Point>
       <Point>ISMUD</Point>
       <Point>MKE VOR</Point>
-      <Point>MI NDB</Point>
       <Point>NN VOR</Point>
       <Point>FU NDB</Point>
       <Point>BO NDB</Point>
@@ -2214,12 +2195,12 @@
       <Point>OPEKO</Point>
       <Point>AGUST</Point>
       <Point>LARAB</Point>
-      <Point>AGTOS</Point>
       <Point>KALAG</Point>
       <Point>NISET</Point>
       <Point>SAKLO</Point>
       <Point>POREN</Point>
       <Point>AGTEM</Point>
+      <Point>AGTOS</Point>
       <Point>AGTAG</Point>
       <Point>TARON</Point>
       <Point>TUTRI</Point>
@@ -2636,7 +2617,6 @@
       <Point>NFNH</Point>
       <Point>NFNK</Point>
       <Point>NFNG</Point>
-      <Point>DAMOK</Point>
       <Point>MAMDU</Point>
       <Point>MOALA</Point>
       <Point>KEONE</Point>
@@ -2673,7 +2653,6 @@
       <Point>SADIM</Point>
       <Point>RUMUS</Point>
       <Point>TISTO</Point>
-      <Point>NUNSI</Point>
       <Point>MUBRA</Point>
       <Point>DOVIK</Point>
       <Point>ELKEK</Point>
@@ -2698,7 +2677,6 @@
       <Point>UKS NDB</Point>
       <Point>OVRON</Point>
       <Point>UNVAT</Point>
-      <Point>MI NDB</Point>
       <Point>NN VOR</Point>
       <Point>FU NDB</Point>
       <Point>BO NDB</Point>

@@ -123,7 +123,7 @@
       <Threshold Name="28" Position="-18.047272+178.571136" ExtendedCentrelineTrack="108.6" ExtendedCentrelineLength="15" ExtendedCentrelineTickInterval="5" />
     </Runway>
   </Map>
- <Map Type="System2" Name="NFNA_VFR" Priority="1" Center="-22.014444+166.213056">
+   <Map Type="System2" Name="NFNA_VFR" Priority="1" Center="-22.014444+166.213056">
     <Symbol Type="HollowSquare">
 		<Point>-181114.000+1773209.000</Point> <!-- ABM Korotogo -->
 		<Point>-174343.000+1772524.000</Point> <!-- ABM Labone Island -->
