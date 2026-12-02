@@ -8,7 +8,7 @@
     waypoint: ["LB", "MT"]
   SID: "BRAVO"
 - if:
-    waypoint: ["NN", "MI", "MELEB"]
+    waypoint: ["NN"]
   SID: "CHARLI"
 - if:
     waypoint: ["ATOLL"]
