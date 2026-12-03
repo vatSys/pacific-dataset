@@ -136,25 +136,16 @@
       <Runway Name="02" DataRunway="02">
         <SID Name="ALFA" />
         <SID Name="CHARLI" />
-        <SID Name="DELTA" />
-        <SID Name="ECHO" />
-        <SID Name="FOXTRO" />
         <SID Name="GOLF" />
       </Runway>
       <Runway Name="09" DataRunway="09">
         <SID Name="ALFA" />
         <SID Name="CHARLI" />
-        <SID Name="DELTA" />
-        <SID Name="ECHO" />
-        <SID Name="FOXTRO" />
         <SID Name="GOLF" />
       </Runway>
       <Runway Name="20" DataRunway="20">
         <SID Name="ALFA" />
         <SID Name="CHARLI" />
-        <SID Name="DELTA" />
-        <SID Name="ECHO" />
-        <SID Name="FOXTRO" />
         <SID Name="GOLF" />
         <SID Name="HOTEL" />
         <STAR Name="AGTA2B" ApproachName="RNP-AR" />
@@ -165,9 +156,6 @@
       <Runway Name="27" DataRunway="27">
         <SID Name="ALFA" />
         <SID Name="CHARLI" />
-        <SID Name="DELTA" />
-        <SID Name="ECHO" />
-        <SID Name="FOXTRO" />
         <SID Name="GOLF" />
       </Runway>
     </Airport>
@@ -361,10 +349,6 @@ AGUST/
 LARAB/
 IKUMA/
 KIKEM
-</Airway>
-    <Airway Name="A577">
-MI NDB/
-AGTOS
 </Airway>
     <Airway Name="A578">
 KALAG/
@@ -1501,10 +1485,6 @@ MELEB/
 NOVAT/
 NA VOR
 </Airway>
-    <Airway Name="Q281">
-MI NDB/
-NAVUA
-</Airway>
     <Airway Name="Q289">
 MELEB/
 NAVUA
@@ -1529,7 +1509,7 @@ RUTEB/
 TOMIK
 </Airway>
     <Airway Name="Q311">
-MI NDB/
+NN VOR/
 YADUA/
 NAMLA
 </Airway>
@@ -1615,10 +1595,6 @@ NFNK
     <Airway Name="Q820">
 NA VOR/
 NFNG
-</Airway>
-    <Airway Name="Q920">
-MI NDB/
-DAMOK
 </Airway>
     <Airway Name="Q95">
 LAVAV/
@@ -1747,10 +1723,6 @@ DUGAN
 TISTO/
 JPA VOR
 </Airway>
-    <Airway Name="T272">
-MI NDB/
-NAVUA
-</Airway>
     <Airway Name="T273">
 MELEB/
 NAVUA
@@ -1778,11 +1750,6 @@ MAMDU
     <Airway Name="T286">
 NA NDB/
 NFNK
-</Airway>
-    <Airway Name="T287">
-MI NDB/
-NUNSI/
-NA NDB
 </Airway>
     <Airway Name="T288">
 MELEB/
@@ -3038,6 +3005,7 @@ DIL VOR
     <Point Name="PASGA" Type="Fix">-082625.110+1253443.390</Point>
     <Point Name="PASNI" Type="Fix">-081001.000+1392950.000</Point>
     <Point Name="PATBO" Type="Fix">-083101.200+1255557.720</Point>
+    <Point Name="PATLA" Type="Fix">-175328.000+1772001.000</Point>
     <Point Name="PAYPO" Type="Fix">+084150.320+1675631.988</Point>
     <Point Name="PEBLU" Type="Fix">-380635.392+1705127.619</Point>
     <Point Name="PEBTA" Type="Fix">-105750.600+1401030.700</Point>
@@ -3813,7 +3781,6 @@ DIL VOR
     <Point Name="MAJ" Type="Navaid" NavaidType="NDB" Frequency="316.000">+070355.040+1711606.881</Point>
     <Point Name="MD" Type="Navaid" NavaidType="NDB" Frequency="383.000">-222840.800+1662802.201</Point>
     <Point Name="MG" Type="Navaid" NavaidType="NDB" Frequency="394.000">-221611.600+1662823.099</Point>
-    <Point Name="MI" Type="Navaid" NavaidType="NDB" Frequency="364.000">-175359.000+1771932.000</Point>
     <Point Name="MOE" Type="Navaid" NavaidType="NDB" Frequency="212.000">-020342.000+1472536.000</Point>
     <Point Name="MR" Type="Navaid" NavaidType="NDB" Frequency="388.000">-212853.800+1680208.902</Point>
     <Point Name="MUD" Type="Navaid" NavaidType="NDB" Frequency="400.000">-081951.870+1571517.662</Point>
@@ -4163,31 +4130,6 @@ DIL VOR
       <Transition Name="NAVUA">NAVUA</Transition>
       <Transition Name="PANDO">PANDO</Transition>
     </SID>
-    <SID Name="DELTA" Airport="NFFN" Runways="02,09,20,27">
-      <Route Runway="02">-174501.109+1772650.039/-174358.640+1772735.193/-174340.878+1772736.042/-174324.896+1772727.859/-174314.599+1772712.641/-174306.162+1772359.077/-174310.177+1772340.374/-174322.424+1772326.151/-174339.745+1772320.073/-174357.677+1772323.708/MELEB</Route>
-      <Route Runway="09">-174527.961+1772720.149/-174546.290+1772833.511/-174600.010+1772846.574/-174618.102+1772850.739/-174635.770+1772844.899/-174648.330+1772830.604/-174652.452+1772811.642/-174615.223+1772503.381/-174617.716+1772450.872/-174625.605+1772441.143/-174636.966+1772436.562/-174649.029+1772438.250/-174658.851+1772445.795/-174704.040+1772457.355/MELEB</Route>
-      <Route Runway="20">-174622.120+1772544.789/-175030.385+1772232.777/-175036.686+1772215.535/-175023.689+1772101.553/-175015.425+1772044.347/-175000.163+1772033.661/-174941.869+1772032.266/-174925.298+1772040.527/MELEB</Route>
-      <Route Runway="27">-174511.801+1772613.009/-174419.712+1772159.465/-174423.808+1772140.544/-174436.310+1772126.254/-174453.919+1772120.367/-174511.990+1772124.436/-174525.752+1772137.386/MELEB</Route>
-      <Transition Name="EXORA">EXORA</Transition>
-      <Transition Name="GODAP">GODAP</Transition>
-      <Transition Name="LUPLO">LUPLO</Transition>
-      <Transition Name="NA">NA VOR</Transition>
-      <Transition Name="NAVUA">NAVUA</Transition>
-    </SID>
-    <SID Name="ECHO" Airport="NFFN" Runways="02,09,20,27">
-      <Route Runway="02">-174501.109+1772650.039/-174358.193+1772735.333/-174339.738+1772735.776/-174323.504+1772726.553/-174313.761+1772710.091/-174313.080+1772650.727/-174321.633+1772633.555/MI NDB</Route>
-      <Route Runway="09">-174527.961+1772720.149/-174545.932+1772832.917/-174558.543+1772845.731/-174615.427+1772850.759/-174632.567+1772846.800/MI NDB</Route>
-      <Route Runway="20">-174622.120+1772544.789/-174713.924+1772505.257/MI NDB</Route>
-      <Route Runway="27">-174511.801+1772613.009/-174455.651+1772451.487/-174501.143+1772434.608/-174513.400+1772422.255/MI NDB</Route>
-      <Transition Name="NA">-175511.160+1772112.656/-175517.342+1772126.292/NA VOR</Transition>
-      <Transition Name="NAVUA">-175511.160+1772112.656/-175513.679+1772116.677/-175515.690+1772121.000/NAVUA</Transition>
-    </SID>
-    <SID Name="FOXTRO" Airport="NFFN" Runways="02,09,20,27">
-      <Route Runway="02">-174501.109+1772650.039/-174358.193+1772735.333/-174339.738+1772735.776/-174323.504+1772726.553/-174313.761+1772710.091/-174313.080+1772650.727/-174321.633+1772633.555/MI NDB/AGTOS</Route>
-      <Route Runway="09">-174527.961+1772720.149/-174545.932+1772832.917/-174558.543+1772845.731/-174615.427+1772850.759/-174632.567+1772846.800/MI NDB/AGTOS</Route>
-      <Route Runway="20">-174622.120+1772544.789/-174713.924+1772505.257/MI NDB/AGTOS</Route>
-      <Route Runway="27">-174511.801+1772613.009/-174455.651+1772451.487/-174501.143+1772434.608/-174513.400+1772422.255/MI NDB/AGTOS</Route>
-    </SID>
     <SID Name="GOLF" Airport="NFFN" Runways="02,09,20,27">
       <Route Runway="02">-174501.109+1772650.039/-174404.340+1772729.736/-174334.746+1772731.370/-174308.021+1772717.924/-174250.693+1772652.685/-174246.582+1772632.276</Route>
       <Route Runway="09">-174527.961+1772720.149/-174546.587+1772826.048/-174609.599+1772847.653/-174639.797+1772854.374/-174709.177+1772844.428/-174729.951+1772820.449/-174736.613+1772748.794/-174735.269+1772737.969</Route>
@@ -4221,7 +4163,6 @@ DIL VOR
     <SID Name="CHARLI" Airport="NFNA" Runways="10">
       <Route Runway="10">-180250.179+1783416.090/-180310.263+1783515.260/-180311.782+1783535.079/-180258.880+1783550.333/-180240.630+1783557.288/-180221.432+1783554.270/-180205.913+1783542.005/-180157.816+1783523.452/-180159.090+1783503.082/NA VOR</Route>
       <Transition Name="MELEB">MELEB</Transition>
-      <Transition Name="MI">MI NDB</Transition>
       <Transition Name="NN">NN VOR</Transition>
     </SID>
     <SID Name="DELTA" Airport="NFNA" Runways="10,28">
@@ -4239,7 +4180,6 @@ DIL VOR
     <SID Name="GOLF" Airport="NFNA" Runways="28">
       <Route Runway="28">-180227.211+1783307.081/-180203.262+1783203.143/-180142.257+1783045.011</Route>
       <Transition Name="MELEB">MELEB</Transition>
-      <Transition Name="MI">MI NDB</Transition>
       <Transition Name="NN">NN VOR</Transition>
     </SID>
     <SID Name="EAST" Airport="NVVV" Runways="29">
