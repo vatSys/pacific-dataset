@@ -133,6 +133,10 @@
       NAVUA
     </Line>
     <!--STARs-->
+    <Symbol Type="HollowTriangle">
+      <Point>PATLA</Point>
+      <Point>MIKAX</Point>
+    </Symbol>
     <Symbol Type="Circle">
       <Point>NN VOR</Point>
       <Point>NA VOR</Point>
@@ -221,6 +225,8 @@
       <Point>TOMIK</Point>
       <Point>PAKDA</Point>
       <Point>GILUM</Point>
+      <Point>PATLA</Point>
+      <Point>MIKAX</Point>
     </Label>
   </Map>
 </Maps>
