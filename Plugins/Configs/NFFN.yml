@@ -9,23 +9,16 @@
     waypoint: ["TUTRI", "KABAR"]
   SID: "ALFA"
 - if:
-    waypoint: ["BIDNA", "PANDO", "MAKSO"]
+    waypoint: ["BIDNA", "LATIT", "PANDO", "MAKSO", "GODAP", "LUPLO", "EXORA", "NA", "NAVUA"]
   SID: "CHARLI"
-- if:
-    waypoint: ["GODAP", "LUPLO", "EXORA"]
-  SID: "DELTA"
-- if:
-    waypoint: ["NA", "NAVUA"]
-  SID: "ECHO"
-- if:
-    runway: ["20"]
-    waypoint: ["NA", "NAVUA"]
-  SID: "HOTEL"
-- if:
-    waypoint: ["AGTOS"]
-  SID: "FOXTRO"
 - if:
     waypoint: ["BEACH", "ALBAB", "TEPEK", "VIPOB"]
   SID: "GOLF"
+  
+  # HOTEL SID only used for RWY20 to NA VOR
+- if:
+    runway: ["20"]
+    waypoint: ["NA"]
+  SID: "HOTEL"
 
 - departures: ["119.1", "120.1", "123.6"]

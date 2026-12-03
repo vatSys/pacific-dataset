@@ -79,70 +79,6 @@
       PANDO
     </Line>
     <Line>
-      <!--Rwy02 DELTA-->
-      -174306.162+1772359.077/
-      -174310.177+1772340.374/
-      -174322.424+1772326.151/
-      -174339.745+1772320.073/
-      -174357.677+1772323.708/
-      MELEB
-    </Line>
-    <Line>
-      <!--Rwy02 DELTA.EXORA-->
-      MELEB/
-      EXORA
-    </Line>
-    <Line>
-      <!--Rwy02 DELTA.GODAP-->
-      MELEB/
-      GODAP
-    </Line>
-    <Line>
-      <!--Rwy02 DELTA.LUPLO-->
-      MELEB/
-      LUPLO
-    </Line>
-    <Line>
-      <!--Rwy02 DELTA.NA-->
-      MELEB/
-      NA VOR
-    </Line>
-    <Line>
-      <!--Rwy02 DELTA.NAVUA-->
-      MELEB/
-      NAVUA
-    </Line>
-    <Line>
-      <!--Rwy02 ECHO-->
-      -174501.109+1772650.039/
-      -174358.193+1772735.333/
-      -174339.738+1772735.776/
-      -174323.504+1772726.553/
-      -174313.761+1772710.091/
-      -174313.080+1772650.727/
-      -174321.633+1772633.555/
-      MI NDB
-    </Line>
-    <Line>
-      <!--Rwy02 ECHO.NA-->
-      MI NDB/
-      -175511.160+1772112.656/
-      -175517.342+1772126.292/
-      NA VOR
-    </Line>
-    <Line>
-      <!--Rwy02 ECHO.NAVUA-->
-      -175511.160+1772112.656/
-      -175513.679+1772116.677/
-      -175515.690+1772121.000/
-      NAVUA
-    </Line>
-    <Line>
-      <!--Rwy02 FOXTRO-->
-      MI NDB/
-      AGTOS
-    </Line>
-    <Line>
       <!--Rwy02 GOLF-->
       -174501.109+1772650.039/
       -174404.340+1772729.736/
@@ -175,8 +111,6 @@
     <Symbol Type="Circle">
       <Point>NN VOR</Point>
       <Point>NA VOR</Point>
-      <Point>MELEB</Point>
-      <Point>MI NDB</Point>
     </Symbol>
     <Symbol Type="HollowStar">
       <Point>KABAR</Point>
@@ -189,7 +123,6 @@
       <Point>MAKSO</Point>
       <Point>NAVUA</Point>
       <Point>PANDO</Point>
-      <Point>AGTOS</Point>
       <Point>ALBAB</Point>
       <Point>BEACH</Point>
       <Point>TEPEK</Point>
@@ -210,14 +143,12 @@
       <Point>NA VOR</Point>
       <Point>NAVUA</Point>
       <Point>PANDO</Point>
-      <Point>MELEB</Point>
-      <Point>MI NDB</Point>
-      <Point>AGTOS</Point>
       <Point>ALBAB</Point>
       <Point>BEACH</Point>
       <Point>TEPEK</Point>
       <Point>VIPOB</Point>
       <Point>AGTEM</Point>
+      <Point>AGTOS</Point>
       <Point>AGTAG</Point>
       <Point>TARON</Point>
       <Point>TOLUS</Point>
@@ -248,6 +179,8 @@
       <Point>VENAN</Point>
       <Point>VIBEX</Point>
       <Point>LEBUT</Point>
+      <Point>YADUA</Point>
+      <Point>NAMLA</Point>
       <Point>PAGBO</Point>
       <Point>PUNIX</Point>
       <Point>ALEBO</Point>

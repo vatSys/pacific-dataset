@@ -101,6 +101,11 @@
       LUPLO
     </Line>
     <Line>
+      <!--Q311-->
+      YADUA/
+      NAMLA
+    </Line>
+    <Line>
       <!--Q343-->
       PAGBO/
       PUNIX/
@@ -147,8 +152,8 @@
       <Threshold Name="09" Position="-17.753278+177.436947" ExtendedCentrelineTrack="284.5" ExtendedCentrelineLength="15" ExtendedCentrelineTickInterval="5" />
       <Threshold Name="27" Position="-17.757767+177.455597" ExtendedCentrelineTrack="104.5" ExtendedCentrelineLength="5" ExtendedCentrelineTickInterval="5" />
     </Runway>
-  </Map>
-  <Map Type="System2" Name="NFFN_VFR_LANES" Priority="1" Center="-17.756389+177.443611">
+	</Map>
+	<Map Type="System2" Name="NFFN_VFR_LANES" Priority="1" Center="-17.756389+177.443611">
     <Label HasLeader="True" LabelOrientation="NW">
       <Point Name="VICTOR">-173531.000+1772944.000</Point>
 	  <Point Name="TIVUA HELO">-173649.000+1772051.000</Point>

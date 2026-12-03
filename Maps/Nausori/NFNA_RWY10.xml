@@ -59,11 +59,6 @@
       MELEB
     </Line>
     <Line>
-      <!--Rwy10 CHARLI.MI-->
-      NA VOR/
-      MI NDB
-    </Line>
-    <Line>
       <!--Rwy10 CHARLI.NN-->
       NA VOR/
       NN VOR
@@ -91,7 +86,6 @@
     <!--STARs-->
     <Symbol Type="Circle">
       <Point>NA VOR</Point>
-      <Point>MI NDB</Point>
       <Point>NN VOR</Point>
     </Symbol>
     <Symbol Type="HollowStar">
@@ -113,7 +107,6 @@
       <Point>NFNS</Point>
       <Point>NA VOR</Point>
       <Point>MELEB</Point>
-      <Point>MI NDB</Point>
       <Point>NN VOR</Point>
       <Point>ATOLL</Point>
       <Point>SAPIR</Point>
