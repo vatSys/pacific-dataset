@@ -5511,7 +5511,8 @@ DIL VOR
     <Airport ICAO="NVSV" FullName="Valesdir" Position="-164746.000+1681037.000" Elevation="30" />
     <Airport ICAO="NVSW" FullName="Walaha" Position="-152441.400+1674128.200" Elevation="30" />
     <Airport ICAO="NVSX" FullName="South West Bay" Position="-162901.100+1672643.500" Elevation="30" />
-    <Airport ICAO="NVSZ" FullName="North West Santo (Laymoli)" Position="-145254.000+1663329.000" Elevation="30" />
+	<Airport ICAO="NVSY" FullName="Lopeni" Position="-164732.029+1682209.430" Elevation="30" />
+    <Airport ICAO="NVSZ" FullName="North West Santo (Lajmoli)" Position="-145254.000+1663329.000" Elevation="30" />
     <Airport ICAO="NVVA" FullName="Aneityum" Position="-201456.400+1694615.600" Elevation="15" />
     <Airport ICAO="NVVB" FullName="Aniwa" Position="-191424.000+1693618.000" Elevation="104" />
     <Airport ICAO="NVVD" FullName="Dillons Bay" Position="-184610.000+1690005.000" Elevation="370" />
