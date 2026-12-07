@@ -85,7 +85,7 @@
   </Sector>
   
   <!-- Solomon Islands -->
-  <Sector FullName="Honiara Radio" Frequency="124.625" Callsign="AGGG_FSS" Name="AGGG FIS">
+  <Sector FullName="Honiara Radio" Frequency="121.300" Callsign="AGGG_FSS" Name="AGGG FIS">
 	<Volumes>AGGG</Volumes>
   </Sector>
   
@@ -102,7 +102,7 @@
     <Volumes>TSN</Volumes>
     <ResponsibleSectors>COL,FLD</ResponsibleSectors>
   </Sector>
-  <Sector FullName="Coral Oceanic" Frequency="133.150" Callsign="BN-COL_FSS" Name="COL" DisplayInSectorsWindow="False">
+  <Sector FullName="Coral Oceanic" Frequency="124.625" Callsign="BN-COL_FSS" Name="COL" DisplayInSectorsWindow="False">
     <Volumes>COL</Volumes>
   </Sector>
   <Sector FullName="Flinders Oceanic" Frequency="132.850" Callsign="BN-FLD_FSS" Name="FLD" DisplayInSectorsWindow="False">
