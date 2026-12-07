@@ -824,6 +824,7 @@
 		<Point>NVSV</Point>
 		<Point>NVSW</Point>
 		<Point>NVSX</Point>
+		<Point>NVSY</Point>
 		<Point>NVSZ</Point>
 		<Point>NVVA</Point>
 		<Point>NVVB</Point>
@@ -1492,6 +1493,7 @@
 		<Point>NVSV</Point>
 		<Point>NVSW</Point>
 		<Point>NVSX</Point>
+		<Point>NVSY</Point>
 		<Point>NVSZ</Point>
 		<Point>NVVA</Point>
 		<Point>NVVB</Point>
