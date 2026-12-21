@@ -321,6 +321,7 @@
 		<Point>AYEG</Point>
 		<Point>AYEH</Point>
 		<Point>AYEI</Point>
+		<Point>AYEJ</Point>
 		<Point>AYEK</Point>
 		<Point>AYEL</Point>
 		<Point>AYEM</Point>
@@ -667,6 +668,7 @@
 		<Point>AYVM</Point>
 		<Point>AYVO</Point>
 		<Point>AYVP</Point>
+		<Point>AYVR</Point>
 		<Point>AYVS</Point>
 		<Point>AYVU</Point>
 		<Point>AYVV</Point>
@@ -741,6 +743,7 @@
 		<Point>AYZB</Point>
 		<Point>AYZH</Point>
 		<Point>AYZI</Point>
+		<Point>AYZK</Point>
 		<Point>AYZM</Point>
 		<Point>AYZN</Point>
 		<Point>AYZO</Point>
@@ -990,6 +993,7 @@
 		<Point>AYEG</Point>
 		<Point>AYEH</Point>
 		<Point>AYEI</Point>
+		<Point>AYEJ</Point>
 		<Point>AYEK</Point>
 		<Point>AYEL</Point>
 		<Point>AYEM</Point>
@@ -1336,6 +1340,7 @@
 		<Point>AYVM</Point>
 		<Point>AYVO</Point>
 		<Point>AYVP</Point>
+		<Point>AYVR</Point>
 		<Point>AYVS</Point>
 		<Point>AYVU</Point>
 		<Point>AYVV</Point>
@@ -1410,6 +1415,7 @@
 		<Point>AYZB</Point>
 		<Point>AYZH</Point>
 		<Point>AYZI</Point>
+		<Point>AYZK</Point>
 		<Point>AYZM</Point>
 		<Point>AYZN</Point>
 		<Point>AYZO</Point>
