@@ -4768,6 +4768,7 @@ DIL VOR
     <Airport ICAO="AYEG" FullName="Mengina" Position="-062908.880+1445908.160" />
     <Airport ICAO="AYEH" FullName="Morehead" Position="-084248.960+1413829.760" />
     <Airport ICAO="AYEI" FullName="Milei" Position="-090445.120+1473601.800" />
+    <Airport ICAO="AYEJ" FullName="Petto Island" Position="-070434.680+1470702.424" />
     <Airport ICAO="AYEK" FullName="Membok" Position="-062827.120+1410110.920" />
     <Airport ICAO="AYEL" FullName="Eliptamin" Position="-050234.800+1414046.560" />
     <Airport ICAO="AYEM" FullName="Eleme" Position="-044854.720+1435438.520" />
@@ -5217,6 +5218,7 @@ DIL VOR
     </Airport>
     <Airport ICAO="AYVO" FullName="Tonu" Position="-063917.813+1552559.153" />
     <Airport ICAO="AYVP" FullName="Woposali" Position="-063929.520+1441738.040" />
+    <Airport ICAO="AYVR" FullName="Tauri" Position="-074655.000+1460245.000" Elevation="442" />
     <Airport ICAO="AYVS" FullName="Mt Masava" Position="-041256.261+1514620.989" />
     <Airport ICAO="AYVU" FullName="Murua" Position="-075540.728+1455052.462" />
     <Airport ICAO="AYVV" FullName="Vivigani" Position="-091823.000+1501912.000" />
@@ -5303,6 +5305,7 @@ DIL VOR
     <Airport ICAO="AYZB" FullName="Sibilanga" Position="-032647.760+1423005.760" />
     <Airport ICAO="AYZH" FullName="Tunnel Hill" Position="-041130.858+1520854.859" />
     <Airport ICAO="AYZI" FullName="Silur" Position="-043142.600+1530311.520" />
+    <Airport ICAO="AYZK" FullName="Mt Kapiminga" Position="-074410.000+1455335.000" Elevation="813" />
     <Airport ICAO="AYZM" FullName="Wasum" Position="-060300.000+1492026.880" />
     <Airport ICAO="AYZN" FullName="Sissano" Position="-025955.320+1420230.480" />
     <Airport ICAO="AYZO" FullName="Mt Warioro" Position="-101720.767+1492425.225" />
@@ -5511,7 +5514,8 @@ DIL VOR
     <Airport ICAO="NVSV" FullName="Valesdir" Position="-164746.000+1681037.000" Elevation="30" />
     <Airport ICAO="NVSW" FullName="Walaha" Position="-152441.400+1674128.200" Elevation="30" />
     <Airport ICAO="NVSX" FullName="South West Bay" Position="-162901.100+1672643.500" Elevation="30" />
-    <Airport ICAO="NVSZ" FullName="North West Santo (Laymoli)" Position="-145254.000+1663329.000" Elevation="30" />
+    <Airport ICAO="NVSY" FullName="Lopeni" Position="-164732.029+1682209.430" Elevation="30" />
+    <Airport ICAO="NVSZ" FullName="North West Santo (Lajmoli)" Position="-145254.000+1663329.000" Elevation="30" />
     <Airport ICAO="NVVA" FullName="Aneityum" Position="-201456.400+1694615.600" Elevation="15" />
     <Airport ICAO="NVVB" FullName="Aniwa" Position="-191424.000+1693618.000" Elevation="104" />
     <Airport ICAO="NVVD" FullName="Dillons Bay" Position="-184610.000+1690005.000" Elevation="370" />
